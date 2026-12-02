@@ -55,3 +55,8 @@ Welcome:                 Viewer:
 ## Optional extension
 
 Explain an alternative implementation and its tradeoff without adding a dependency. Keep required behavior intact.
+
+## Preserved course API: ImageBackground
+
+Android execution emitted an ImageBackground deprecation warning. It is retained because this lab explicitly requires it and runs on the preserved baseline. [Current React Native guidance](https://reactnative.dev/docs/imagebackground) prefers a View with an absolutely positioned Image for future work. Discuss this before teaching; no migration is silently included in this exercise.
+
