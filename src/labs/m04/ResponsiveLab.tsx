@@ -1,12 +1,10 @@
-import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { sampleProduct } from '../../provided/product';
 
 export default function ResponsiveLab() {
-  // TODO M04.1: replace fixed values with live dimensions and responsive decisions.
-  const width = 320;
-  const height = 640;
-  const sideBySide = false;
-  const imageHeight = 180;
+  const { width, height } = useWindowDimensions();
+  const sideBySide = width >= 600 && width > height;
+  const imageHeight = Math.min(280, Math.max(120, height * 0.35));
   return (
     <ScrollView contentContainerStyle={styles.container}>
       <Text>Window: {Math.round(width)} x {Math.round(height)} dp</Text>
@@ -29,6 +27,6 @@ const styles = StyleSheet.create({
   image: { width: '100%' },
   copy: { gap: 8, flex: 1 },
   title: { fontSize: 22, fontWeight: '600' },
-  row: { /* TODO M04.1: direction and alignment */ },
-  half: { /* TODO M04.1: proportional image width */ },
+  row: { flexDirection: 'row', alignItems: 'center' },
+  half: { width: '45%' },
 });
