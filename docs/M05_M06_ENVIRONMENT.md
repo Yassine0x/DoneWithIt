@@ -10,7 +10,7 @@ A single icon family: @react-native-vector-icons/ionicons 14.0.0 (manifest ^14.0
 npx expo install @react-native-vector-icons/ionicons expo-font --npm
 ```
 
-The default dynamic import bundles the font and registers it with Expo Font at runtime. No /static entry, custom font download, native development build or static font plugin is needed for Expo Go. The CLI automatically added icon/font config plugins; those new static-embedding plugins were removed as unnecessary for this dynamic setup. The original app configuration is retained. The deprecated @expo/vector-icons wrapper was not introduced.
+The default dynamic import bundles the font. Supplied ClassroomFonts preloads it once with Expo useFonts before icons mount, avoiding the late native-loader failure observed in SDK 58 Expo Go. No /static entry, custom font download, native development build or static font plugin is needed for Expo Go. The CLI automatically added icon/font config plugins; those new static-embedding plugins were removed as unnecessary for this dynamic setup. The original app configuration is retained. The deprecated @expo/vector-icons wrapper was not introduced.
 
 The image/shape assets remain the four original local CC0 PNGs documented in ASSETS.md. Ionicons is distributed by its package under its own MIT license; dependency licenses are not replaced by the image CC0 dedication. No extra product photo was added.
 

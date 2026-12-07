@@ -28,7 +28,7 @@ M05 has four independent labs. M06 supplies completed earlier-module components 
 
 src/labs/m05/ contains temporary labs. src/components/ contains editable M05 components or supplied M06 prerequisites. src/theme/ and src/data/ hold small typed design values and deterministic local data. src/screens/ contains retained marketplace screens. src/provided/ is supplied classroom infrastructure, distinct from future Expo Router application navigation.
 
-Each lab owns its scroll container. The classroom preview gives it bounded non-scrollable space and safe left/right/bottom edges; its header owns top. A vertical FlatList is never wrapped by a vertical ScrollView. M06 supplies GestureHandlerRootView outside the existing SafeAreaProvider. Earlier-module sources/docs remain historical context and are not extra current-module activities.
+Each lab owns its scroll container. The classroom preview gives it bounded non-scrollable space and safe left/right/bottom edges; its header owns top. A vertical FlatList is never wrapped by a vertical ScrollView. M06 supplies GestureHandlerRootView outside the existing SafeAreaProvider. ClassroomFonts preloads the local Ionicons font once through Expo useFonts before opening the menu; it is supplied infrastructure, not an exercise. Earlier-module sources/docs remain historical context and are not extra current-module activities.
 
 ## Verify and report a problem
 
