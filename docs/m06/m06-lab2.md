@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
 1. Replace selectedId and feedback constants with local state. Pressing a row selects its stable id and displays ListItem selected styling/semantics.
 2. Pass selectedId as FlatList extraData. Add ItemSeparatorComponent with an 8 dp high View.
 3. Inside the supplied MessageRow, wrap ListItem in ReanimatedSwipeable imported from react-native-gesture-handler/ReanimatedSwipeable. Use a local SwipeableMethods ref, overshootRight false and rightThreshold 40.
-4. Provide renderRightActions with a 112 dp wide container, vertically centered and with 8 dp left padding. Its real Mark read button uses the same callback as the always-visible alternative.
+4. Provide renderRightActions with a 112 dp wide container, vertically centered and with 8 dp left padding. Its real Mark read button uses the same callback as the always-visible alternative. Track local actionOpen using onSwipeableOpen/onSwipeableClose. Hide the action subtree while closed with accessibilityElementsHidden and importantForAccessibility; expose it while open.
 5. Implement mark-read feedback as Marked message-XX as read locally. Do not delete, reorder or modify the dataset. Close that row after the action through its ref.
 6. Keep the visible Mark read: Collection enquiry XX button. Verify both the left-swipe route and this non-gesture route work repeatedly.
 
