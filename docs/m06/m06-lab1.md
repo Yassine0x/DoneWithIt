@@ -29,6 +29,7 @@ These are the only files to stage for this exercise. All listed files must be im
 - src/components/AppText.tsx
 - src/components/AppButton.tsx
 - src/data/marketplace.ts
+- src/provided/ClassroomFonts.tsx
 - App.tsx (root providers)
 - src/provided/ExercisePreview.tsx and src/provided/exercises.ts (classroom infrastructure)
 - package.json, package-lock.json, app.json (already compatible)
