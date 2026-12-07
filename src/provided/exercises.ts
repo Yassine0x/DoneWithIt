@@ -1,14 +1,12 @@
 import type { ComponentType } from 'react';
-import ResponsiveLab from '../labs/m04/ResponsiveLab';
-import FlexboxLab from '../labs/m04/FlexboxLab';
-import AdvancedFlexboxLab from '../labs/m04/AdvancedFlexboxLab';
-import WelcomeScreen from '../screens/WelcomeScreen';
-import ImageViewingScreen from '../screens/ImageViewingScreen';
-// Provided educational preview registry; not marketplace navigation.
+import VisualStylesLab from '../labs/m05/VisualStylesLab';
+import TypographyLab from '../labs/m05/TypographyLab';
+import IconsPlatformLab from '../labs/m05/IconsPlatformLab';
+import ReusableComponentsLab from '../labs/m05/ReusableComponentsLab';
+// Supplied classroom registry, distinct from future marketplace routing.
 export const exercises: { id: string; title: string; Screen: ComponentType }[] = [
-  { id: 'responsive', title: 'Build With Responsive Dimensions', Screen: ResponsiveLab },
-  { id: 'flexbox', title: 'Solve Flexbox Layout Exercises', Screen: FlexboxLab },
-  { id: 'advanced', title: 'Build Complex Flexbox Layouts', Screen: AdvancedFlexboxLab },
-  { id: 'welcome', title: 'Build the Welcome and Image Screens - Welcome', Screen: WelcomeScreen },
-  { id: 'image', title: 'Build the Welcome and Image Screens - Image', Screen: ImageViewingScreen },
+  { id: 'visual', title: 'Apply Visual Styles', Screen: VisualStylesLab },
+  { id: 'typography', title: 'Create Reusable Style Components', Screen: TypographyLab },
+  { id: 'icons', title: 'Implement Icons and Platform Styles', Screen: IconsPlatformLab },
+  { id: 'components', title: 'Build Button, Card, and ListItem Components', Screen: ReusableComponentsLab },
 ];
