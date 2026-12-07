@@ -1,62 +1,43 @@
-# DoneWithIt — Student exercises
+# DoneWithIt — M05 student starter
 
-ESTIAM · 4XMOBIL · fourth-year software engineering. Frontend-only second-hand marketplace taught progressively. Current module: **m04**.
+ESTIAM · 4XMOBIL · fourth-year software engineering. Turn Functional Screens Into a Coherent App. Node.js **24 LTS**, npm, Git and SDK 58-compatible Expo Go. Frontend only, local data and bundled illustrations. No account, backend or cloud build required.
 
-## Requirements and installation
+## Run
 
-Node.js **24 LTS**, npm, Git, and an SDK 58-compatible Expo Go on an available Android/iOS device or emulator. No backend, subscriptions or cloud builds required. Windows users do not need an iOS Simulator.
-
-~~~sh
-node --version
+```powershell
+fnm env --shell powershell | Out-String | Invoke-Expression
+fnm use 24
 npm ci
 npx expo start
-~~~
+```
 
-Scan the QR code using compatible Expo Go. Confirm SDK support before class. Hermes remains the existing Expo default. See [environment](docs/ENVIRONMENT.md).
+Other Node version managers are fine. Confirm node --version begins with v24. The inherited Yarn packageManager field was corrected to npm on these new branches, matching package-lock.json and the required npm ci workflow. No earlier branch was changed.
 
-## Module branches and preserving work
+## Module and independent previews
 
-Student master/M02 tags preserve the first app. m03 and m04 are independent starters. Commit work on a personal branch, or explicitly stash it with git stash push -u before switching. Never discard unfinished labs.
+Current branch: m05. Open each exact activity title in the classroom menu. Back to exercises remounts the selector and resets local preview state. M06 has separate Account and Listings entries for its third lab.
 
-~~~sh
-git switch m03
-git switch -c my-m03-work
-# Later, after committing or stashing:
-git switch m04
+M05 has four independent labs. M06 supplies completed earlier-module components and does not require merging your M05 work. Its own list labs remain unfinished starters.
+
+- [Current module guide](docs/m05/README.md)
+- [Safe branch/fork workflow](docs/STUDENT_WORKFLOW_M05_M06.md)
+- [Environment and compatibility](docs/M05_M06_ENVIRONMENT.md)
+- [Local asset rights](docs/ASSETS.md)
+
+## Architecture
+
+src/labs/m05/ contains temporary labs. src/components/ contains editable M05 components or supplied M06 prerequisites. src/theme/ and src/data/ hold small typed design values and deterministic local data. src/screens/ contains retained marketplace screens. src/provided/ is supplied classroom infrastructure, distinct from future Expo Router application navigation.
+
+Each lab owns its scroll container. The classroom preview gives it bounded non-scrollable space and safe left/right/bottom edges; its header owns top. A vertical FlatList is never wrapped by a vertical ScrollView. M06 supplies GestureHandlerRootView outside the existing SafeAreaProvider. Earlier-module sources/docs remain historical context and are not extra current-module activities.
+
+## Verify and report a problem
+
+```sh
 npm ci
-npx expo start --clear
-~~~
-
-Tap the activity title in the classroom menu. Back to exercises resets local state. M04 integration has separate Welcome and Image entries.
-
-The m04 starter contains no M03 corrections. Keep the two repositories separate.
-
-## Work and verify
-
-Search TODO M03 / TODO M04. Valid placeholders and empty styles mark tasks. Read the brief and modify listed files only. Provided selector/provider/data are infrastructure, not completed exercises.
-
-~~~sh
 npx expo lint
 npx tsc --noEmit
 npx expo-doctor
 npx expo export --platform android
-~~~
+```
 
-Export checks bundling only. Test native alerts, feedback, safe areas and resizing on a device; record platform and sizes. See [M03 guide](docs/m03/README.md) and [M04 guide](docs/m04/README.md).
-
-## Structure
-
-~~~text
-App.tsx                   provider + preview
-src/provided/             supplied selector, registry, typed data
-src/labs/m03/, m04/        temporary exercise screens
-src/screens/              Welcome / Image screens retained after M04
-assets/branding/, images/ original bundled images
-docs/m03/, docs/m04/      guides and separate briefs
-~~~
-
-Student branches contain only their module source; the other guide explains how to switch. Classroom preview is separate from future app navigation. M05 components, M06 lists, M07 inputs and M08 forms are deferred.
-
-## Technical difficulties
-
-Save work, then report branch/commit (git rev-parse --short HEAD), node/npm versions, platform/Expo Go version, exact failing command, full error and reproduction steps. Add a screenshot if useful, omit credentials. Try npm ci and npx expo start --clear after changing branches. Do not silently upgrade SDK dependencies. See [asset license](docs/ASSETS.md).
+Export is a bundle check, not an iOS/native usability test. Save work and report branch/commit, node/npm/Expo Go versions, platform/window size, exact command/error and reproduction steps. Do not silently upgrade SDK or use npm audit fix --force. Follow each lab checklist. Later modules' forms, navigation, backend and authentication are out of scope.
