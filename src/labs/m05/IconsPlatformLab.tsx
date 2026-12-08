@@ -1,10 +1,9 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Icon from '../../components/Icon';
 
 export default function IconsPlatformLab() {
-  // TODO M05.3.2: label actual Platform.OS, then use Platform.select for panel padding and radius.
   return <ScrollView contentContainerStyle={styles.screen}>
-    <Text>Platform: TODO</Text>
+    <Text>Platform: {Platform.OS}</Text>
     <View style={styles.panel}>
       <View style={styles.row}><Icon name="pricetag-outline" /><Text>Local marketplace</Text></View>
       <View style={styles.row}><Icon name="mail-outline" size={48} color="#ffffff" backgroundColor="#70410d" /><Text>Messages preview</Text></View>
@@ -16,5 +15,13 @@ export default function IconsPlatformLab() {
 const styles = StyleSheet.create({
   screen: { padding: 24, gap: 16 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  panel: { gap: 16, backgroundColor: '#ffffff' /* TODO M05.3.2 */ },
+  panel: {
+    gap: 16,
+    backgroundColor: '#ffffff',
+    ...Platform.select({
+      ios: { padding: 20, borderRadius: 16 },
+      android: { padding: 16, borderRadius: 8 },
+      default: { padding: 16, borderRadius: 8 },
+    }),
+  },
 });
