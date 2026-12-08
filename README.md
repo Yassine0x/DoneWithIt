@@ -41,3 +41,5 @@ npx expo export --platform android
 ```
 
 Export is a bundle check, not an iOS/native usability test. Save work and report branch/commit, node/npm/Expo Go versions, platform/window size, exact command/error and reproduction steps. Do not silently upgrade SDK or use npm audit fix --force. Follow each lab checklist. Later modules' forms, navigation, backend and authentication are out of scope.
+
+[Starter verification](docs/M05_M06_VERIFICATION.md)
