@@ -25,7 +25,8 @@ const styles = StyleSheet.create({
     }),
   },
   clip: { overflow: 'hidden', borderRadius: theme.radii.card, borderWidth: 1, borderColor: theme.colors.border },
-  image: { width: '100%', aspectRatio: 4 / 3, backgroundColor: '#efe8dc' },
+  // Image adds the file's own size by default; clear that height so aspectRatio decides it.
+  image: { width: '100%', height: undefined, aspectRatio: 4 / 3, backgroundColor: '#efe8dc' },
   copy: { padding: theme.spacing.md, gap: theme.spacing.sm },
   title: { fontSize: 20, lineHeight: 28, fontWeight: '600' },
   subtitle: { color: theme.colors.primary, fontWeight: '600' },
