@@ -1,4 +1,4 @@
-import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Image, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { sampleProduct } from '../../provided/product';
 
 export default function VisualStylesLab() {
@@ -22,9 +22,23 @@ const styles = StyleSheet.create({
   title: { fontSize: 20, fontWeight: '600' },
   image: { width: '100%', height: 200, backgroundColor: '#efe8dc' },
   // TODO M05.1.1: outer margin 8, rounded background and platform-appropriate shadow.
-  shadow: {},
+  shadow: {
+    margin: 8,
+    borderRadius: 16,
+    backgroundColor: 'white',
+    ...Platform.select({
+      ios: {
+        shadowColor: 'black',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.18,
+        shadowRadius: 6,
+      },
+      android: { elevation: 4 },
+      default: {},
+    }),
+  },
   // TODO M05.1.2: border 1, radius 16 and clipping without clipping the outer shadow.
-  clip: {},
+  clip: { borderWidth: 1, borderColor: '#c4cbd0', borderRadius: 16, overflow: 'hidden' },
   // TODO M05.1.3: inner padding 16 and content gap 8.
-  copy: {},
+  copy: { padding: 16, gap: 8 },
 });
