@@ -63,7 +63,7 @@ export default function TextInputLab() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [description, setDescription] = useState('');
-  void setName; void setEmail; void setPassword; void setDescription;
+  void setName; void setEmail; void setPassword; void setDescription; void password;
   return <LabPage>
     <AppText variant="title">Polished text inputs</AppText>
     <AppTextInput icon="person-outline" accessibilityLabel="Display name" placeholder="Display name"

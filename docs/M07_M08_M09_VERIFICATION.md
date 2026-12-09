@@ -5,10 +5,10 @@ Node.js 24.23.0 LTS; npm 11.21.3; Windows PowerShell. All commands below were ex
 | Command | Exit code | Seconds |
 |---|---:|---:|
 | npm ci | 0 | 52.55 |
-| npx expo lint | 0 | 22.82 |
-| npx tsc --noEmit | 0 | 6.15 |
+| npx expo lint | 0 | 26.76 |
+| npx tsc --noEmit | 0 | 5.13 |
 | npx expo-doctor | 1 | 4.22 |
-| npx expo export --platform android | 0 | 11.65 |
+| npx expo export --platform android | 0 | 19.02 |
 
 Expo Doctor: 19/20 checks pass. The inherited dependency version check recommends Expo ~58.1.2, React Native 0.88.2 and expo-status-bar ~58.0.6. The baseline intentionally remains Expo 58.0.26, React Native 0.88.1 and expo-status-bar 58.0.5. No SDK migration or warning exclusions were added.
 

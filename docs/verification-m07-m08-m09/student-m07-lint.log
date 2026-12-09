@@ -1,6 +1,0 @@
-
-C:\dev\4xmobil\DoneWithIt\src\labs\m07\TextInputLab.tsx
-  9:10  warning  'password' is assigned a value but never used  @typescript-eslint/no-unused-vars
-
-✖ 1 problem (0 errors, 1 warning)
-
