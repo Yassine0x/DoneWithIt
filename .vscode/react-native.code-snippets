@@ -1,0 +1,26 @@
+{
+  "Native screen": {
+    "scope": "typescriptreact",
+    "prefix": "dwi-screen",
+    "description": "Typed native screen; expand into an empty TSX file.",
+    "body": [
+      "// TODO M09.3.1: write this snippet body with placeholders, mirrored tab stops and final cursor position."
+    ]
+  },
+  "Component with props": {
+    "scope": "typescriptreact",
+    "prefix": "dwi-props",
+    "description": "Typed actionable component; expand into an empty TSX file.",
+    "body": [
+      "// TODO M09.3.2: write this snippet body with placeholders, mirrored tab stops and final cursor position."
+    ]
+  },
+  "Controlled input": {
+    "scope": "typescriptreact",
+    "prefix": "dwi-input",
+    "description": "Controlled native input; expand into an empty TSX file.",
+    "body": [
+      "// TODO M09.3.3: write this snippet body with placeholders, mirrored tab stops and final cursor position."
+    ]
+  }
+}

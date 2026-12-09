@@ -5,9 +5,12 @@ import { theme } from '../theme/theme';
 
 export type ListItemProps = {
   title: string; subtitle?: string; image?: ImageSourcePropType; icon?: IconName;
-  onPress?: () => void; selected?: boolean;
+  onPress?: () => void; selected?: boolean; showChevron?: boolean; titleNumberOfLines?: number; subtitleNumberOfLines?: number;
 };
 export default function ListItem({ title, subtitle, image, icon, onPress, selected = false }: ListItemProps) {
+  // TODO M09.1.1: accept optional chevron and line-limit props without breaking existing callers.
+  // TODO M09.1.2: constrain flexible text, preserve fixed media and add tail ellipses.
+  // TODO M09.1.3: render a decorative trailing chevron only on actionable rows when requested.
   const content = (
     <View style={[styles.row, selected && styles.selected]}>
       {image ? <Image source={image} style={styles.image} resizeMode="cover" accessible={false} /> :

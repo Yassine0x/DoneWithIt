@@ -1,12 +1,10 @@
 import type { ComponentType } from 'react';
-import FlatListLab from '../labs/m06/FlatListLab';
-import InteractiveListLab from '../labs/m06/InteractiveListLab';
-import AccountScreen from '../screens/AccountScreen';
-import ListingsScreen from '../screens/ListingsScreen';
-// Supplied non-navigational classroom registry: three activities, two independent integration screens.
+import Screen0 from '../screens/MessagesScreen';
+import Screen1 from '../labs/m09/CategoryPickerLab';
+import Screen2 from '../labs/m09/SnippetPracticeLab';
+// Non-navigational classroom preview; unmounting resets exercise state.
 export const exercises: { id: string; title: string; Screen: ComponentType }[] = [
-  { id: 'flatlist', title: 'Implement FlatList', Screen: FlatListLab },
-  { id: 'interactive-list', title: 'Build Interactive List Features', Screen: InteractiveListLab },
-  { id: 'account', title: 'Build Account and Listings Screens - Account', Screen: AccountScreen },
-  { id: 'listings', title: 'Build Account and Listings Screens - Listings', Screen: ListingsScreen },
+  { id: 'M09.1', title: 'Improve the Messages Screen', Screen: Screen0 },
+  { id: 'M09.2', title: 'Create CategoryPickerItem', Screen: Screen1 },
+  { id: 'M09.3', title: 'Set Up Custom Snippets', Screen: Screen2 },
 ];

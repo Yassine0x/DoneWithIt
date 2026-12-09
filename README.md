@@ -1,45 +1,18 @@
-# DoneWithIt — M06 student starter
+# DoneWithIt — M09 student starter
 
-ESTIAM · 4XMOBIL · fourth-year software engineering. Make Marketplace Lists Useful, Not Just Visible. Node.js **24 LTS**, npm, Git and SDK 58-compatible Expo Go. Frontend only, local data and bundled illustrations. No account, backend or cloud build required.
+Expo 58.0.26 / React Native 0.88.1 / React 19.3.0 / TypeScript 6.0.3. Use Node.js 24 LTS (verified 24.23.0).
 
-## Run
-
-```powershell
-fnm env --shell powershell | Out-String | Invoke-Expression
-fnm use 24
+~~~powershell
 npm ci
 npx expo start
-```
+~~~
 
-Other Node version managers are fine. Confirm node --version begins with v24. The inherited Yarn packageManager field was corrected to npm on these new branches, matching package-lock.json and the required npm ci workflow. No earlier branch was changed.
+Choose an independent exercise in the classroom selector. Back resets local state. No backend, accounts, publishing or navigation library is used.
 
-## Module and independent previews
+- [Improve the Messages Screen](docs/m09/m09-lab1.md)
+- [Create CategoryPickerItem](docs/m09/m09-lab2.md)
+- [Set Up Custom Snippets](docs/m09/m09-lab3.md)
 
-Current branch: m06. Open each exact activity title in the classroom menu. Back to exercises remounts the selector and resets local preview state. M06 has separate Account and Listings entries for its third lab.
+See [branch transitions](docs/STUDENT_WORKFLOW_M06_M09.md) and [verification](docs/M07_M08_M09_VERIFICATION.md).
 
-M05 has four independent labs. M06 supplies completed earlier-module components and does not require merging your M05 work. Its own list labs remain unfinished starters.
-
-- [Current module guide](docs/m06/README.md)
-- [Safe branch/fork workflow](docs/STUDENT_WORKFLOW_M05_M06.md)
-- [Environment and compatibility](docs/M05_M06_ENVIRONMENT.md)
-- [Local asset rights](docs/ASSETS.md)
-
-## Architecture
-
-src/labs/m06/ contains temporary labs. src/components/ contains editable M05 components or supplied M06 prerequisites. src/theme/ and src/data/ hold small typed design values and deterministic local data. src/screens/ contains retained marketplace screens. src/provided/ is supplied classroom infrastructure, distinct from future Expo Router application navigation.
-
-Each lab owns its scroll container. The classroom preview gives it bounded non-scrollable space and safe left/right/bottom edges; its header owns top. A vertical FlatList is never wrapped by a vertical ScrollView. M06 supplies GestureHandlerRootView outside the existing SafeAreaProvider. ClassroomFonts preloads the local Ionicons font once through Expo useFonts before opening the menu; it is supplied infrastructure, not an exercise. Earlier-module sources/docs remain historical context and are not extra current-module activities.
-
-## Verify and report a problem
-
-```sh
-npm ci
-npx expo lint
-npx tsc --noEmit
-npx expo-doctor
-npx expo export --platform android
-```
-
-Export is a bundle check, not an iOS/native usability test. Save work and report branch/commit, node/npm/Expo Go versions, platform/window size, exact command/error and reproduction steps. Do not silently upgrade SDK or use npm audit fix --force. Follow each lab checklist. Later modules' forms, navigation, backend and authentication are out of scope.
-
-[Starter verification](docs/M05_M06_VERIFICATION.md)
+VS Code workspace snippets: .vscode/react-native.code-snippets. Expand into empty TSX files; no extension is required. Other editors may type the same patterns manually. Personal editor settings are not part of this exercise.

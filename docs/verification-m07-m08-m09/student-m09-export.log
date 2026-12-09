@@ -1,0 +1,26 @@
+Starting Metro Bundler
+
+| (node:46420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:46420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:46420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:46420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:46420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+Android Bundled 7512ms index.ts (1154 modules)
+
+› Assets (3):
+assets\images\blue-chair.png (4.2KB)
+assets\images\desk-lamp.png (4.2KB)
+node_modules\@react-native-vector-icons\ionicons\fonts\Ionicons.ttf (390KB)
+
+› android bundles (1):
+_expo/static/js/android/index-829be855466ed2edd81f9be940f2e8a3.hbc (3MB)
+
+› Files (1):
+metadata.json (341B)
+
+Exported: dist
