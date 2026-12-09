@@ -35,9 +35,11 @@ Then set tracking to your own fork and install that branch's dependencies, for e
 ~~~powershell
 git push -u origin m07
 npm ci
-npx expo start
+npx expo start --clear
 ~~~
 
 Repeat with m08 or m09. If the branch is not yet published by the instructor, use the matching supplied ZIP folder and wait for its upstream branch before the fetch-based workflow. Never push to upstream. Do not reset, clean, force push or merge unrelated module implementations.
 
 All exercises mount independently. Read-only prerequisites are part of the starter; completing earlier labs is not required. Stage only the exact editable files listed in the exercise.
+
+After changing branches and reinstalling dependencies, --clear rebuilds Metro assets. During verification an inherited font-loading fallback after a branch change disappeared after this restart; no font package or SDK change was necessary.
