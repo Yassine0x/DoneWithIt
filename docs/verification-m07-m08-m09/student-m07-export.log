@@ -1,0 +1,14 @@
+Starting Metro Bundler
+
+Android Bundled 8995ms index.ts (1136 modules)
+
+› Assets (1):
+node_modules\@react-native-vector-icons\ionicons\fonts\Ionicons.ttf (390KB)
+
+› android bundles (1):
+_expo/static/js/android/index-7ab74fcaf9fff2aa098151bc048f980f.hbc (2.9MB)
+
+› Files (1):
+metadata.json (213B)
+
+Exported: dist
