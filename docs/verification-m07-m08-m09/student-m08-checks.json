@@ -1,0 +1,37 @@
+[
+  {
+    "check": "ci",
+    "command": "npm.cmd ci",
+    "exitCode": 0,
+    "seconds": 83.17,
+    "log": "student-m08-ci.log"
+  },
+  {
+    "check": "lint",
+    "command": "npx.cmd expo lint",
+    "exitCode": 0,
+    "seconds": 2.94,
+    "log": "student-m08-lint.log"
+  },
+  {
+    "check": "types",
+    "command": "npx.cmd tsc --noEmit",
+    "exitCode": 0,
+    "seconds": 1.53,
+    "log": "student-m08-types.log"
+  },
+  {
+    "check": "doctor",
+    "command": "npx.cmd expo-doctor",
+    "exitCode": 1,
+    "seconds": 2.84,
+    "log": "student-m08-doctor.log"
+  },
+  {
+    "check": "export",
+    "command": "npx.cmd expo export --platform android",
+    "exitCode": 0,
+    "seconds": 8.73,
+    "log": "student-m08-export.log"
+  }
+]

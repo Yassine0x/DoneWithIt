@@ -1,0 +1,16 @@
+Starting Metro Bundler
+
+| (node:40144) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+Android Bundled 7130ms index.ts (1288 modules)
+
+› Assets (1):
+node_modules\@react-native-vector-icons\ionicons\fonts\Ionicons.ttf (390KB)
+
+› android bundles (1):
+_expo/static/js/android/index-00521a629c41bc8f2ed97c71a972a4d7.hbc (3.1MB)
+
+› Files (1):
+metadata.json (213B)
+
+Exported: dist

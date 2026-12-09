@@ -1,0 +1,30 @@
+import { useState } from 'react';
+import { FlatList, Modal, StyleSheet } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import AppButton from './AppButton';
+import ListItem from './ListItem';
+import PickerTrigger from '../provided/m07/PickerTrigger';
+import { categories, type Category } from '../data/categories';
+import { theme } from '../theme/theme';
+export type AppModalPickerProps = {
+  value: Category | null; onChange: (item: Category | null) => void; accessibilityLabel: string;
+};
+export default function AppModalPicker({ value, onChange, accessibilityLabel }: AppModalPickerProps) {
+  const [visible, setVisible] = useState(false);
+  function choose(item: Category | null) { onChange(item); setVisible(false); }
+  return <>
+    <PickerTrigger selectedItem={value} onPress={() => setVisible(true)} accessibilityLabel={accessibilityLabel} />
+    <Modal visible={visible} animationType="slide" onRequestClose={() => setVisible(false)}>
+      <SafeAreaView style={styles.modal} accessibilityViewIsModal>
+        <AppButton label="Cancel category selection" variant="secondary" onPress={() => setVisible(false)} />
+        <FlatList<Category> data={categories} keyExtractor={item => item.id} extraData={value?.id}
+          renderItem={({ item }) => <ListItem title={item.label} icon={item.icon}
+            selected={item.id === value?.id} onPress={() => choose(item)} />} />
+        <AppButton label="Clear category" variant="secondary" onPress={() => choose(null)} />
+      </SafeAreaView>
+    </Modal>
+  </>;
+}
+const styles = StyleSheet.create({
+  modal: { flex: 1, backgroundColor: theme.colors.background, padding: theme.spacing.md, gap: theme.spacing.md },
+});
