@@ -1,9 +1,45 @@
-import { TextInput, View, type TextInputProps } from 'react-native';
-import type { IconName } from './Icon';
+import { StyleSheet, TextInput, View, type TextInputProps } from 'react-native';
+import Icon, { type IconName } from './Icon';
+import { theme } from '../theme/theme';
+
 export type AppTextInputProps = TextInputProps & { icon?: IconName };
-export default function AppTextInput({ icon, ...props }: AppTextInputProps) {
-  // TODO M07.1.1: render the optional decorative Icon and style a theme-based input container.
-  void icon;
-  // TODO M07.1.2: preserve native props/style, flexible text, multiline layout and font scaling.
-  return <View><TextInput {...props} /></View>;
+
+export default function AppTextInput({
+  icon, style, multiline, placeholderTextColor = theme.colors.muted, ...props
+}: AppTextInputProps) {
+  return (
+    <View style={[styles.container, multiline && styles.containerMultiline]}>
+      {icon ? (
+        <Icon name={icon} size={32} color={theme.colors.muted} backgroundColor="transparent" />
+      ) : null}
+      <TextInput
+        {...props}
+        multiline={multiline}
+        placeholderTextColor={placeholderTextColor}
+        style={[styles.input, multiline && styles.inputMultiline, style]}
+      />
+    </View>
+  );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    minHeight: 52,
+    paddingHorizontal: theme.spacing.md,
+    gap: theme.spacing.sm,
+    borderWidth: 1,
+    borderColor: theme.colors.border,
+    borderRadius: theme.radii.small,
+    backgroundColor: theme.colors.surface,
+  },
+  containerMultiline: { minHeight: 112, alignItems: 'flex-start' },
+  input: {
+    flex: 1,
+    fontSize: 16,
+    color: theme.colors.text,
+    paddingVertical: 12,
+  },
+  inputMultiline: { alignSelf: 'stretch', textAlignVertical: 'top' },
+});
